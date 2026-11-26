@@ -1,82 +1,60 @@
-<div align="center">
+<img src="./assets/header.svg" width="100%" alt="Milap Magar, software engineer in Kathmandu. Backend and databases today, data pipelines next.">
 
-<!-- Banner -->
-<!-- <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1e1e2e,100:cba6f7&height=220&section=header&text=Milap%20Magar&fontSize=55&fontColor=cdd6f4&animation=fadeIn&fontAlignY=35&desc=Software%20Engineer%20%7C%20Full-Stack%20%26%20Systems&descAlignY=55&descSize=18" width="100%"/> -->
-<div align="center">
-  <a href="https://yashahire.com">
-  <img  src="https://raw.githubusercontent.com/Platane/snk/output/github-contribution-grid-snake.svg"
-       alt="snake" /></a>
-</div>
+I'm a software engineer with 2+ years of full-stack experience, currently at [Chatblix](https://chatblix.com), where I work on a unified inbox for WhatsApp, Instagram, Messenger, Telegram and TikTok. Part of that job is the PostgreSQL schema and normalising five platforms' webhook formats into one idempotent message model.
 
-<!-- Dynamic Typing Header -->
-<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=22&duration=3000&pause=800&color=CBA6F7&center=true&vCenter=true&width=650&lines=Software+Engineer+%7C+Full-Stack+%26+Systems;Building+Chatblix+%E2%80%94+Multi-Channel+Messaging+SaaS;Java+%2F+Spring+Boot+%2F+Node.js+%2F+TypeScript;Sharpening+Data+Structures+%26+Algorithms;Designing+Scalable+System+Architecture" alt="Typing SVG"/>
+Getting data from many sources into one reliable shape is the work I want to specialise in, so I'm building toward a career in **data engineering**: strengthening my SQL and data modeling, and learning the big-data toolchain from the ground up.
 
-<br/>
+[Portfolio](https://milapmagar.com.np) · [LinkedIn](https://www.linkedin.com/in/milap-magar-21427a229/) · [Email](mailto:info@milapmagar.com.np)
 
-<!-- Badges -->
+## Technical focus
+
+| Area | Tools and practices |
+| :--- | :--- |
+| **Languages** | Java · TypeScript · JavaScript · SQL |
+| **Databases** | PostgreSQL · MySQL · MongoDB · schema design · versioned migrations · row-level security |
+| **Backend** | Spring Boot · Node.js (Fastify, Express) · REST APIs · JWT auth · role-based access control |
+| **Tooling** | Docker · GitHub Actions · Maven · Testcontainers · Git |
+| **Frontend** | React · Next.js · Tailwind CSS |
+| **Learning now** | Python · Hadoop and MapReduce · Snowflake · data modeling |
+
+## Featured projects
+
+### [Book API](https://github.com/Freeleaf-Labs/java-book-api)
+
+REST API for a library catalogue: JWT auth with rotating refresh tokens, paged and filtered search, admin endpoints, and integration tests that run against a real PostgreSQL in Testcontainers on every push.
+
+`Java 25` `Spring Boot 4` `PostgreSQL` `Docker` `GitHub Actions`
+
+### [Hajir](https://github.com/Milap-Magar/qr_attendance)
+
+Multi-school QR attendance backend. Every query is scoped to the caller's organization, the schema evolves through versioned SQL migrations, and the test suite runs against its own database.
+
+`TypeScript` `Fastify` `Drizzle ORM` `PostgreSQL` `Bun`
+
+### [CodeNest](https://github.com/Milap-Magar/codenest)
+
+Lightweight code hosting with no custom server. Authorization lives in the database, enforced by PostgreSQL row-level security policies and PL/pgSQL triggers.
+
+`PostgreSQL` `PL/pgSQL` `Supabase` `React` `TypeScript`
+
+## Currently learning
+
+- **Advanced SQL and data modeling**, beyond the transactional schemas I design today
+- **Python** for data processing, alongside the Java I already use
+- **Hadoop and MapReduce**: filtering, aggregating and processing large datasets in parallel
+- **Snowflake** and cloud data warehousing
+- **System design**: distributed-systems case studies such as message queues and event aggregation
+
+## GitHub activity
+
 <p align="center">
-  <a href="mailto:info@milapmagar.com.np"><img src="https://img.shields.io/badge/Email-info%40milapmagar.com.np-CBA6F7?style=for-the-badge&logo=gmail&logoColor=white&labelColor=1e1e2e"/></a>
-  <a href="https://milapmagar.com.np/"><img src="https://img.shields.io/badge/Portfolio-milapmagar.com.np-89B4FA?style=for-the-badge&logo=vercel&logoColor=white&labelColor=1e1e2e"/></a>
-  <a href="https://www.linkedin.com/in/milap-magar-21427a229"><img src="https://img.shields.io/badge/LinkedIn-Connect-A6E3A1?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=1e1e2e"/></a>
-  <a href="https://instagram.com/milaapeeey"><img src="https://img.shields.io/badge/Instagram-milaapeeey-F5C2E7?style=for-the-badge&logo=instagram&logoColor=white&labelColor=1e1e2e"/></a>
+  <img src="https://streak-stats.demolab.com/?user=Milap-Magar&mode=weekly&background=0D1117&border=30363D&stroke=30363D&ring=2DD4BF&fire=2DD4BF&currStreakNum=E6EDF3&sideNums=E6EDF3&currStreakLabel=2DD4BF&sideLabels=8B949E&dates=8B949E&border_radius=14&disable_animations=true" width="495" alt="GitHub activity for Milap Magar: total contributions, current weekly streak and longest weekly streak">
 </p>
 
-</div>
+## Connect
 
-<br/>
+I'm open to backend and data engineering opportunities, and happy to talk about either.
 
-## 👨‍💻 About Me
-
-I'm a **Software Engineer** with **2+ years of experience** across **full-stack development and systems-level architecture** — not just UI work. I design and build production systems end-to-end: REST/API backends, data modeling, authentication flows, and the frontend layers that sit on top of them.
-
-- 🚀 Currently building **Chatblix** — a multi-channel customer messaging SaaS platform
-- 🧠 Actively sharpening **Data Structures & Algorithms**
-- 🏗️ Focused on scalable **full-stack system architecture**
-- 🌱 Always shipping — check my pinned repos below
-- 📫 Reach me at **info@milapmagar.com.np**
-
-<br/>
-
-## 🛠️ Tech Stack
-
-**Languages**
-
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-
-**Backend & Databases**
-
-![Spring Boot](https://img.shields.io/badge/Spring%20Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=node.js&logoColor=white)
-![Express](https://img.shields.io/badge/Express-000000?style=for-the-badge&logo=express&logoColor=white)
-![Fastify](https://img.shields.io/badge/Fastify-000000?style=for-the-badge&logo=fastify&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
-
-**Frontend & UI**
-
-![React](https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black)
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
-![TailwindCSS](https://img.shields.io/badge/TailwindCSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)
-![Redux](https://img.shields.io/badge/Redux-764ABC?style=for-the-badge&logo=redux&logoColor=white)
-![Zustand](https://img.shields.io/badge/Zustand-20232A?style=for-the-badge&logo=zustand&logoColor=white)
-
-**Developer Tools**
-
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
-
-<br/>
-
-## 📊 GitHub Stats
-
-<div align="center">
-  <img src="https://streak-stats.demolab.com/?user=Milap-Magar&theme=catppuccin-mocha&hide_border=true" width="60%"/>
-</div>
-
-<br/>
-
-<div align="center">
-  <sub>⚡ Built with logic, shipped with intent — Milap Magar</sub>
-</div>
+- **Email**: [info@milapmagar.com.np](mailto:info@milapmagar.com.np)
+- **LinkedIn**: [linkedin.com/in/milap-magar-21427a229](https://www.linkedin.com/in/milap-magar-21427a229/)
+- **Portfolio**: [milapmagar.com.np](https://milapmagar.com.np)
