@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 408 171" width="408" height="171" role="img" aria-labelledby="t d">
+<title id="t">Book API</title><desc id="d">Library catalogue REST API. JWT auth with rotating refresh tokens, paged search, and integration tests against a real PostgreSQL in Testcontainers. Built with Java 25, Spring Boot 4, PostgreSQL, GitHub Actions.</desc>
+<style>
+.m{font-family:ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace}.s{font-family:-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif}
+.fx{transform-box:fill-box;transform-origin:center}
+@keyframes drift-a{to{transform:translate(-46px,22px)}}
+@keyframes drift-b{to{transform:translate(38px,-18px)}}
+@keyframes rise{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+@keyframes fade{from{opacity:0}to{opacity:1}}
+@keyframes ping{0%{transform:scale(1);opacity:.55}70%,100%{transform:scale(2.6);opacity:0}}
+@keyframes breathe{0%,100%{opacity:1}50%{opacity:.45}}
+@keyframes run{to{stroke-dashoffset:var(--run)}}
+@keyframes blink{0%,49%{opacity:1}50%,100%{opacity:0}}
+@keyframes scan{0%,10%,100%{opacity:0}5%{opacity:1}}
+.rise{animation:rise .7s cubic-bezier(.2,.7,.2,1) both}
+.fade{animation:fade .9s ease both}
+.ping{animation:ping 2.4s cubic-bezier(0,0,.2,1) infinite}
+.breathe{animation:breathe 2.4s ease-in-out infinite}
+.static{display:none}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}.motion{display:none}.static{display:inline}}
+.g-a{animation:drift-a 13s ease-in-out infinite alternate}.g-b{animation:drift-b 17s ease-in-out infinite alternate}@keyframes nudge{0%,100%{transform:none}50%{transform:translate(2px,-2px)}}.nudge{animation:nudge 2.4s ease-in-out 0s infinite}</style>
+<defs>
+<clipPath id="card"><rect x=".5" y=".5" width="407" height="170" rx="14"/></clipPath>
+<radialGradient id="gt"><stop offset="0" stop-color="#2dd4bf" stop-opacity=".2"/><stop offset="1" stop-color="#2dd4bf" stop-opacity="0"/></radialGradient>
+<radialGradient id="gv"><stop offset="0" stop-color="#a78bfa" stop-opacity=".2"/><stop offset="1" stop-color="#a78bfa" stop-opacity="0"/></radialGradient>
+<linearGradient id="rg" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="408" y2="171"><stop offset="0" stop-color="#2dd4bf"/><stop offset="1" stop-color="#a78bfa"/></linearGradient>
+<linearGradient id="tv" x1="0" x2="1" y1="0" y2="0"><stop offset="0" stop-color="#2dd4bf"/><stop offset="1" stop-color="#a78bfa"/></linearGradient>
+<pattern id="dots" width="18" height="18" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1" fill="#fff" fill-opacity=".09"/></pattern>
+<linearGradient id="df" x1="0" x2="1" y1="0" y2="0"><stop offset=".25" stop-color="#fff" stop-opacity="0"/><stop offset="1" stop-color="#fff"/></linearGradient>
+<mask id="dm"><rect width="408" height="171" fill="url(#df)"/></mask>
+
+</defs>
+<rect x=".5" y=".5" width="407" height="170" rx="14" fill="#0a0e14"/>
+<g clip-path="url(#card)"><g class=""><circle cx="365.25" cy="-17.1" r="162.45" fill="url(#gt)"/></g>
+<g class=""><circle cx="25.65" cy="196.65" r="145.35" fill="url(#gv)"/></g><rect width="408" height="171" fill="url(#dots)" mask="url(#dm)"/></g>
+<path d="M5 4h12a2 2 0 012 2v14H7a2 2 0 01-2-2zM5 18a2 2 0 012-2h12M9 8h6" fill="none" stroke="#2dd4bf" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" transform="translate(22 22) scale(0.71)"/>
+<g fill="#e8edf4"><path d="M410 0L46 0L46-116L138-116L138-584L46-584L46-700L406-700Q470-700 517.5-678.5Q565-657 591.5-617.5Q618-578 618-523L618-513Q618-465 600-434.5Q582-404 557.5-387.5Q533-371 511-364L511-346Q533-340 559-323.5Q585-307 603.5-276Q622-245 622-195L622-185Q622-127 595-85.5Q568-44 520.5-22Q473 0 410 0M270-292L270-120L394-120Q437-120 463.5-141Q490-162 490-201L490-211Q490-250 464-271Q438-292 394-292L270-292M270-580L270-412L392-412Q433-412 459.5-433Q486-454 486-491L486-501Q486-539 460-559.5Q434-580 392-580" transform="translate(48 36.5) scale(0.018)"/><path d="M306 14Q232 14 173-16Q114-46 80-103Q46-160 46-240L46-256Q46-336 80-393Q114-450 173-480Q232-510 306-510Q380-510 439-480Q498-450 532-393Q566-336 566-256L566-240Q566-160 532-103Q498-46 439-16Q380 14 306 14M306-98Q364-98 402-135.5Q440-173 440-243L440-253Q440-323 402.5-360.5Q365-398 306-398Q248-398 210-360.5Q172-323 172-253L172-243Q172-173 210-135.5Q248-98 306-98" transform="translate(59.95 36.5) scale(0.018)"/><path d="M306 14Q232 14 173-16Q114-46 80-103Q46-160 46-240L46-256Q46-336 80-393Q114-450 173-480Q232-510 306-510Q380-510 439-480Q498-450 532-393Q566-336 566-256L566-240Q566-160 532-103Q498-46 439-16Q380 14 306 14M306-98Q364-98 402-135.5Q440-173 440-243L440-253Q440-323 402.5-360.5Q365-398 306-398Q248-398 210-360.5Q172-323 172-253L172-243Q172-173 210-135.5Q248-98 306-98" transform="translate(70.97 36.5) scale(0.018)"/><path d="M196 0L70 0L70-700L196-700L196-313L214-313L378-496L542-496L313-256L550 0L388 0L214-197L196-197" transform="translate(81.98 36.5) scale(0.018)"/><path d="M154 0L18 0L202-700L432-700L616 0L480 0L442-154L192-154L154 0M308-617L223-276L411-276L326-617" transform="translate(96.49 36.5) scale(0.018)"/><path d="M198 0L66 0L66-700L354-700Q420-700 470.5-673.5Q521-647 549.5-599Q578-551 578-485L578-471Q578-406 548.5-357.5Q519-309 468.5-282.5Q418-256 354-256L198-256L198 0M198-580L198-376L341-376Q388-376 417-402Q446-428 446-473L446-483Q446-528 417-554Q388-580 341-580" transform="translate(107.9 36.5) scale(0.018)"/><path d="M198 0L66 0L66-700L198-700" transform="translate(118.78 36.5) scale(0.018)"/></g>
+<g class="nudge"><path d="M7 17L17 7M9 7h8v8" fill="none" stroke="#6b7889" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" transform="translate(370 22) scale(0.67)"/></g>
+<text class="s" x="22" y="68" font-size="13" font-weight="400" fill="#9aa7b8" text-anchor="start">Library catalogue REST API. JWT auth with rotating</text><text class="s" x="22" y="86.5" font-size="13" font-weight="400" fill="#9aa7b8" text-anchor="start">refresh tokens, paged search, and integration tests</text><text class="s" x="22" y="105" font-size="13" font-weight="400" fill="#9aa7b8" text-anchor="start">against a real PostgreSQL in Testcontainers.</text>
+<g class="rise" style="animation-delay:0.15s">
+<rect x="22" y="127" width="59" height="22" rx="11" fill="#111823" stroke="#2c3747"/>
+<rect x="22" y="127" width="59" height="22" rx="11" fill="none" stroke="#2dd4bf" style="animation:scan 7s ease-in-out 1.2s infinite both"/>
+
+<text class="m" x="30" y="141.4" font-size="10" font-weight="400" fill="#e8edf4" text-anchor="start" textLength="42" lengthAdjust="spacing" >Java 25</text>
+</g>
+<g class="rise" style="animation-delay:0.22s">
+<rect x="87" y="127" width="95" height="22" rx="11" fill="#111823" stroke="#2c3747"/>
+<rect x="87" y="127" width="95" height="22" rx="11" fill="none" stroke="#2dd4bf" style="animation:scan 7s ease-in-out 1.6s infinite both"/>
+
+<text class="m" x="95" y="141.4" font-size="10" font-weight="400" fill="#e8edf4" text-anchor="start" textLength="78" lengthAdjust="spacing" >Spring Boot 4</text>
+</g>
+<g class="rise" style="animation-delay:0.29s">
+<rect x="188" y="127" width="77" height="22" rx="11" fill="#111823" stroke="#2c3747"/>
+<rect x="188" y="127" width="77" height="22" rx="11" fill="none" stroke="#2dd4bf" style="animation:scan 7s ease-in-out 2s infinite both"/>
+
+<text class="m" x="196" y="141.4" font-size="10" font-weight="400" fill="#e8edf4" text-anchor="start" textLength="60" lengthAdjust="spacing" >PostgreSQL</text>
+</g>
+<g class="rise" style="animation-delay:0.36s">
+<rect x="271" y="127" width="101" height="22" rx="11" fill="#111823" stroke="#2c3747"/>
+<rect x="271" y="127" width="101" height="22" rx="11" fill="none" stroke="#2dd4bf" style="animation:scan 7s ease-in-out 2.4s infinite both"/>
+
+<text class="m" x="279" y="141.4" font-size="10" font-weight="400" fill="#e8edf4" text-anchor="start" textLength="84" lengthAdjust="spacing" >GitHub Actions</text>
+</g>
+
+<rect x=".5" y=".5" width="407" height="170" rx="14" fill="none" stroke="#1e2733"/>
+<rect class="runner" x=".5" y=".5" width="407" height="170" rx="14" fill="none" stroke="url(#rg)" stroke-width="1.5" stroke-linecap="round" stroke-dasharray="70 1059.96" style="--run:-1129.96;animation:run 7s linear 0s infinite"/>
+</svg>

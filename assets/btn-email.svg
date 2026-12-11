@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 102 40" width="102" height="40" role="img" aria-labelledby="t">
+<title id="t">Email</title>
+<style>
+.m{font-family:ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace}.s{font-family:-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif}
+.fx{transform-box:fill-box;transform-origin:center}
+@keyframes drift-a{to{transform:translate(-46px,22px)}}
+@keyframes drift-b{to{transform:translate(38px,-18px)}}
+@keyframes rise{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+@keyframes fade{from{opacity:0}to{opacity:1}}
+@keyframes ping{0%{transform:scale(1);opacity:.55}70%,100%{transform:scale(2.6);opacity:0}}
+@keyframes breathe{0%,100%{opacity:1}50%{opacity:.45}}
+@keyframes run{to{stroke-dashoffset:var(--run)}}
+@keyframes blink{0%,49%{opacity:1}50%,100%{opacity:0}}
+@keyframes scan{0%,10%,100%{opacity:0}5%{opacity:1}}
+.rise{animation:rise .7s cubic-bezier(.2,.7,.2,1) both}
+.fade{animation:fade .9s ease both}
+.ping{animation:ping 2.4s cubic-bezier(0,0,.2,1) infinite}
+.breathe{animation:breathe 2.4s ease-in-out infinite}
+.static{display:none}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}.motion{display:none}.static{display:inline}}
+.g-a{animation:drift-a 13s ease-in-out infinite alternate}.g-b{animation:drift-b 17s ease-in-out infinite alternate}@keyframes sweep{0%{transform:translateX(-70px)}22%,100%{transform:translateX(142px)}}.sweep{animation:sweep 5.5s ease-in-out 2s infinite both}</style>
+<defs>
+<clipPath id="card"><rect x=".5" y=".5" width="101" height="39" rx="10"/></clipPath>
+<radialGradient id="gt"><stop offset="0" stop-color="#2dd4bf" stop-opacity=".2"/><stop offset="1" stop-color="#2dd4bf" stop-opacity="0"/></radialGradient>
+<radialGradient id="gv"><stop offset="0" stop-color="#a78bfa" stop-opacity=".2"/><stop offset="1" stop-color="#a78bfa" stop-opacity="0"/></radialGradient>
+<linearGradient id="rg" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="102" y2="40"><stop offset="0" stop-color="#2dd4bf"/><stop offset="1" stop-color="#a78bfa"/></linearGradient>
+<linearGradient id="tv" x1="0" x2="1" y1="0" y2="0"><stop offset="0" stop-color="#2dd4bf"/><stop offset="1" stop-color="#a78bfa"/></linearGradient>
+<pattern id="dots" width="18" height="18" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1" fill="#fff" fill-opacity=".09"/></pattern>
+<linearGradient id="df" x1="0" x2="1" y1="0" y2="0"><stop offset=".25" stop-color="#fff" stop-opacity="0"/><stop offset="1" stop-color="#fff"/></linearGradient>
+<mask id="dm"><rect width="102" height="40" fill="url(#df)"/></mask>
+<linearGradient id="sh" x1="0" x2="1" y1="0" y2="0"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".5" stop-color="#fff" stop-opacity=".16"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
+</defs>
+<rect x=".5" y=".5" width="101" height="39" rx="10" fill="#0a0e14"/>
+<g clip-path="url(#card)"></g>
+<rect x=".5" y=".5" width="101" height="39" rx="10" fill="#111823"/>
+<g clip-path="url(#card)"><g class="sweep motion"><path d="M0 0h34l-14 40h-34z" fill="url(#sh)"/></g></g>
+<path d="M3 6.5h18v11H3zM3.5 7l8.5 6.500L20.5 7" fill="none" stroke="#2dd4bf" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" transform="translate(16 12) scale(0.67)"/>
+<g fill="#e8edf4"><path d="M519 0L73 0L73-700L514-700L514-602L181-602L181-401L486-401L486-303L181-303L181-98L519-98" transform="translate(42 25.5) scale(0.015)"/><path d="M179 0L76 0L76-493L177-493L177-435L193-435Q207-461 238-481Q269-501 322-501Q377-501 410.5-478.5Q444-456 461-421L477-421Q494-455 526.5-478Q559-501 619-501Q667-501 704-481.5Q741-462 763-423.5Q785-385 785-328L785 0L682 0L682-320Q682-365 657.5-389.5Q633-414 588-414Q540-414 511-383Q482-352 482-294L482 0L379 0L379-320Q379-365 354.5-389.5Q330-414 285-414Q237-414 208-383Q179-352 179-294" transform="translate(50.38 25.5) scale(0.015)"/><path d="M229 14Q176 14 134.5-4Q93-22 68.5-57Q44-92 44-142Q44-193 68.5-226.5Q93-260 135.5-277Q178-294 232-294L382-294L382-326Q382-369 356-395Q330-421 276-421Q223-421 195-396Q167-371 158-331L62-362Q74-402 100.5-434.5Q127-467 171-487Q215-507 277-507Q373-507 428-458Q483-409 483-319L483-116Q483-86 511-86L553-86L553 0L476 0Q441 0 419-18Q397-36 397-67L397-70L382-70Q374-55 358-35Q342-15 311-0.5Q280 14 229 14M244-71Q306-71 344-106.5Q382-142 382-204L382-214L238-214Q197-214 172-196.5Q147-179 147-145Q147-111 173-91Q199-71 244-71" transform="translate(63.24 25.5) scale(0.015)"/><path d="M179 0L76 0L76-493L179-493L179 0M128-560Q98-560 77.5-579.5Q57-599 57-630Q57-661 77.5-680.5Q98-700 128-700Q159-700 179-680.5Q199-661 199-630Q199-599 179-579.5Q159-560 128-560" transform="translate(71.89 25.5) scale(0.015)"/><path d="M179 0L76 0L76-700L179-700" transform="translate(75.73 25.5) scale(0.015)"/></g>
+<rect x=".5" y=".5" width="101" height="39" rx="10" fill="none" stroke="#1e2733"/>
+
+</svg>

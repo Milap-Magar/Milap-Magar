@@ -1,60 +1,66 @@
-<img src="./assets/header.svg" width="100%" alt="Milap Magar, software engineer in Kathmandu. Backend and databases today, data pipelines next.">
-
-I'm a software engineer with 2+ years of full-stack experience, currently at [Chatblix](https://chatblix.com), where I work on a unified inbox for WhatsApp, Instagram, Messenger, Telegram and TikTok. Part of that job is the PostgreSQL schema and normalising five platforms' webhook formats into one idempotent message model.
-
-Getting data from many sources into one reliable shape is the work I want to specialise in, so I'm building toward a career in **data engineering**: strengthening my SQL and data modeling, and learning the big-data toolchain from the ground up.
-
-[Portfolio](https://milapmagar.com.np) · [LinkedIn](https://www.linkedin.com/in/milap-magar-21427a229/) · [Email](mailto:info@milapmagar.com.np)
-
-## Technical focus
-
-| Area | Tools and practices |
-| :--- | :--- |
-| **Languages** | Java · TypeScript · JavaScript · SQL |
-| **Databases** | PostgreSQL · MySQL · MongoDB · schema design · versioned migrations · row-level security |
-| **Backend** | Spring Boot · Node.js (Fastify, Express) · REST APIs · JWT auth · role-based access control |
-| **Tooling** | Docker · GitHub Actions · Maven · Testcontainers · Git |
-| **Frontend** | React · Next.js · Tailwind CSS |
-| **Learning now** | Python · Hadoop and MapReduce · Snowflake · data modeling |
-
-## Featured projects
-
-### [Book API](https://github.com/Freeleaf-Labs/java-book-api)
-
-REST API for a library catalogue: JWT auth with rotating refresh tokens, paged and filtered search, admin endpoints, and integration tests that run against a real PostgreSQL in Testcontainers on every push.
-
-`Java 25` `Spring Boot 4` `PostgreSQL` `Docker` `GitHub Actions`
-
-### [Hajir](https://github.com/Milap-Magar/qr_attendance)
-
-Multi-school QR attendance backend. Every query is scoped to the caller's organization, the schema evolves through versioned SQL migrations, and the test suite runs against its own database.
-
-`TypeScript` `Fastify` `Drizzle ORM` `PostgreSQL` `Bun`
-
-### [CodeNest](https://github.com/Milap-Magar/codenest)
-
-Lightweight code hosting with no custom server. Authorization lives in the database, enforced by PostgreSQL row-level security policies and PL/pgSQL triggers.
-
-`PostgreSQL` `PL/pgSQL` `Supabase` `React` `TypeScript`
-
-## Currently learning
-
-- **Advanced SQL and data modeling**, beyond the transactional schemas I design today
-- **Python** for data processing, alongside the Java I already use
-- **Hadoop and MapReduce**: filtering, aggregating and processing large datasets in parallel
-- **Snowflake** and cloud data warehousing
-- **System design**: distributed-systems case studies such as message queues and event aggregation
-
-## GitHub activity
-
 <p align="center">
-  <img src="https://streak-stats.demolab.com/?user=Milap-Magar&mode=weekly&background=0D1117&border=30363D&stroke=30363D&ring=2DD4BF&fire=2DD4BF&currStreakNum=E6EDF3&sideNums=E6EDF3&currStreakLabel=2DD4BF&sideLabels=8B949E&dates=8B949E&border_radius=14&disable_animations=true" width="495" alt="GitHub activity for Milap Magar: total contributions, current weekly streak and longest weekly streak">
+  <img src="./assets/hero.svg" width="100%" alt="Milap Magar — Software Engineer II at Cedar Gate Technologies. Backend and databases today, data pipelines next. Based in Kathmandu, Nepal.">
 </p>
 
-## Connect
+<p align="center">
+  <a href="https://milapmagar.com.np"><img src="./assets/btn-portfolio.svg" height="40" alt="Portfolio"></a>
+  <a href="https://www.linkedin.com/in/milap-magar-21427a229/"><img src="./assets/btn-linkedin.svg" height="40" alt="LinkedIn"></a>
+  <a href="mailto:info@milapmagar.com.np"><img src="./assets/btn-email.svg" height="40" alt="Email"></a>
+</p>
 
-I'm open to backend and data engineering opportunities, and happy to talk about either.
+<h2><img src="./assets/h-about.svg" height="38" alt="About"></h2>
 
-- **Email**: [info@milapmagar.com.np](mailto:info@milapmagar.com.np)
-- **LinkedIn**: [linkedin.com/in/milap-magar-21427a229](https://www.linkedin.com/in/milap-magar-21427a229/)
-- **Portfolio**: [milapmagar.com.np](https://milapmagar.com.np)
+I build backend systems and the databases behind them. From January 5, 2027 I'm a **Software Engineer II at [Cedar Gate Technologies](https://www.cedargate.com)**.
+
+I also designed and built [Chatblix](https://chatblix.com), a unified inbox for WhatsApp, Instagram, Messenger, Telegram and TikTok. The part of that work I enjoyed most was the PostgreSQL schema, and normalising five platforms' webhook formats into one idempotent message model.
+
+Getting data from many sources into one reliable shape is what I want to specialise in, so I'm building toward **data engineering**: stronger SQL and data modeling first, then the big-data toolchain from the ground up.
+
+<p align="center">
+  <img src="./assets/profile.svg" width="408" alt="Milap Magar, Software Engineer II at Cedar Gate Technologies. Based in Kathmandu, Nepal (UTC+5:45). Focus: backend, databases, data pipelines. Shipping production software since 2023.">
+  <img src="./assets/now.svg" width="408" alt="Right now: Software Engineer II at Cedar Gate Technologies from January 5, 2027. Going deeper on SQL and data modeling. Learning Python, Hadoop and MapReduce, and Snowflake.">
+</p>
+
+<h2><img src="./assets/h-journey.svg" height="38" alt="Journey"></h2>
+
+<p align="center">
+  <img src="./assets/journey.svg" width="100%" alt="2023: freelance design and full-stack builds for small businesses. 2025: Chatblix, a unified inbox across five platforms. January 2027: Software Engineer II at Cedar Gate Technologies. Next: data engineering — pipelines, warehousing and data modeling.">
+</p>
+
+<h2><img src="./assets/h-stack.svg" height="38" alt="Stack"></h2>
+
+<p align="center">
+  <img src="./assets/stack-languages.svg" width="408" alt="Languages: Java, TypeScript, JavaScript, SQL">
+  <img src="./assets/stack-frontend.svg" width="408" alt="Frontend: React, Next.js, Tailwind CSS">
+  <img src="./assets/stack-databases.svg" width="408" alt="Databases: PostgreSQL, MySQL, MongoDB, schema design, migrations, row-level security">
+  <img src="./assets/stack-backend.svg" width="408" alt="Backend: Spring Boot, Node.js, Fastify, Express, REST APIs, JWT auth, role-based access control">
+  <img src="./assets/stack-tooling.svg" width="408" alt="Tooling: Docker, GitHub Actions, Maven, Testcontainers, Git">
+  <img src="./assets/stack-learning.svg" width="408" alt="Learning now: Python, Hadoop, MapReduce, Snowflake, data modeling">
+</p>
+
+<h2><img src="./assets/h-projects.svg" height="38" alt="Projects"></h2>
+
+<p align="center">
+  <a href="https://github.com/Freeleaf-Labs/java-book-api"><img src="./assets/project-book-api.svg" width="408" alt="Book API — library catalogue REST API. JWT auth with rotating refresh tokens, paged search, and integration tests against a real PostgreSQL in Testcontainers. Java 25, Spring Boot 4, PostgreSQL, Docker, GitHub Actions."></a>
+  <a href="https://github.com/Milap-Magar/qr_attendance"><img src="./assets/project-hajir.svg" width="408" alt="Hajir — multi-school QR attendance backend. Every query is scoped to the caller's organization, and the schema evolves through versioned SQL migrations. TypeScript, Fastify, Drizzle ORM, PostgreSQL, Bun."></a>
+  <a href="https://github.com/Milap-Magar/codenest"><img src="./assets/project-codenest.svg" width="408" alt="CodeNest — code hosting with no custom server. Authorization lives in the database: PostgreSQL row-level security policies and PL/pgSQL triggers. PostgreSQL, PL/pgSQL, Supabase, React, TypeScript."></a>
+  <a href="https://chatblix.com"><img src="./assets/project-chatblix.svg" width="408" alt="Chatblix — one inbox for WhatsApp, Instagram, Messenger, Telegram and TikTok. Five webhook formats normalised into one idempotent message model. Next.js, TypeScript, Node.js, PostgreSQL."></a>
+</p>
+
+<h2><img src="./assets/h-activity.svg" height="38" alt="Activity"></h2>
+
+<p align="center">
+  <img src="./assets/activity.svg" width="100%" alt="GitHub activity over the last 12 months: total contributions, active days, longest streak and a weekly contribution chart.">
+</p>
+
+<h2><img src="./assets/h-contact.svg" height="38" alt="Contact"></h2>
+
+Happy to talk about backend work, databases and data engineering.
+
+**Email** [info@milapmagar.com.np](mailto:info@milapmagar.com.np) · **LinkedIn** [milap-magar](https://www.linkedin.com/in/milap-magar-21427a229/) · **Portfolio** [milapmagar.com.np](https://milapmagar.com.np)
+
+<p align="center">
+  <img src="./assets/footer.svg" width="100%" alt="">
+</p>
+
+<!-- Every image above is generated by scripts/build.mjs — edit the DATA block there and run `bun scripts/build.mjs`. -->

@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 184 38" width="184" height="38" role="img" aria-labelledby="t">
+<title id="t">Stack</title>
+<style>
+.m{font-family:ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace}.s{font-family:-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif}
+.fx{transform-box:fill-box;transform-origin:center}
+@keyframes drift-a{to{transform:translate(-46px,22px)}}
+@keyframes drift-b{to{transform:translate(38px,-18px)}}
+@keyframes rise{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+@keyframes fade{from{opacity:0}to{opacity:1}}
+@keyframes ping{0%{transform:scale(1);opacity:.55}70%,100%{transform:scale(2.6);opacity:0}}
+@keyframes breathe{0%,100%{opacity:1}50%{opacity:.45}}
+@keyframes run{to{stroke-dashoffset:var(--run)}}
+@keyframes blink{0%,49%{opacity:1}50%,100%{opacity:0}}
+@keyframes scan{0%,10%,100%{opacity:0}5%{opacity:1}}
+.rise{animation:rise .7s cubic-bezier(.2,.7,.2,1) both}
+.fade{animation:fade .9s ease both}
+.ping{animation:ping 2.4s cubic-bezier(0,0,.2,1) infinite}
+.breathe{animation:breathe 2.4s ease-in-out infinite}
+.static{display:none}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}.motion{display:none}.static{display:inline}}
+.g-a{animation:drift-a 13s ease-in-out infinite alternate}.g-b{animation:drift-b 17s ease-in-out infinite alternate}@keyframes hop{0%{transform:translateX(0);opacity:0}15%,80%{opacity:1}100%{transform:translateX(58px);opacity:0}}.hop{animation:hop 2.2s cubic-bezier(.5,0,.3,1) infinite}</style>
+<defs>
+<clipPath id="card"><rect x=".5" y=".5" width="183" height="37" rx="10"/></clipPath>
+<radialGradient id="gt"><stop offset="0" stop-color="#2dd4bf" stop-opacity=".2"/><stop offset="1" stop-color="#2dd4bf" stop-opacity="0"/></radialGradient>
+<radialGradient id="gv"><stop offset="0" stop-color="#a78bfa" stop-opacity=".2"/><stop offset="1" stop-color="#a78bfa" stop-opacity="0"/></radialGradient>
+<linearGradient id="rg" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="184" y2="38"><stop offset="0" stop-color="#2dd4bf"/><stop offset="1" stop-color="#a78bfa"/></linearGradient>
+<linearGradient id="tv" x1="0" x2="1" y1="0" y2="0"><stop offset="0" stop-color="#2dd4bf"/><stop offset="1" stop-color="#a78bfa"/></linearGradient>
+<pattern id="dots" width="18" height="18" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1" fill="#fff" fill-opacity=".09"/></pattern>
+<linearGradient id="df" x1="0" x2="1" y1="0" y2="0"><stop offset=".25" stop-color="#fff" stop-opacity="0"/><stop offset="1" stop-color="#fff"/></linearGradient>
+<mask id="dm"><rect width="184" height="38" fill="url(#df)"/></mask>
+
+</defs>
+<rect x=".5" y=".5" width="183" height="37" rx="10" fill="#0a0e14"/>
+<g clip-path="url(#card)"></g>
+<circle class="fx ping" cx="20" cy="19" r="3.5" fill="#2dd4bf"/><circle cx="20" cy="19" r="3.5" fill="#2dd4bf"/>
+<g fill="#e8edf4"><path d="M309 14Q228 14 166-15Q104-44 69-98Q34-152 34-228L34-256L164-256L164-228Q164-165 203-133.5Q242-102 309-102Q377-102 410.5-129Q444-156 444-198Q444-227 427.5-245Q411-263 379.5-274.5Q348-286 303-296L280-301Q208-317 156.5-341.5Q105-366 77.5-406Q50-446 50-510Q50-574 80.5-619.5Q111-665 166.5-689.5Q222-714 297-714Q372-714 430.5-688.5Q489-663 522.5-612.5Q556-562 556-486L556-456L426-456L426-486Q426-526 410.5-550.5Q395-575 366-586.5Q337-598 297-598Q237-598 208.5-575.5Q180-553 180-514Q180-488 193.5-470Q207-452 234-440Q261-428 303-419L326-414Q401-398 456.5-373Q512-348 543-307Q574-266 574-202Q574-138 541.5-89.5Q509-41 449.5-13.5Q390 14 309 14" transform="translate(38 25) scale(0.017)"/><path d="M400 0L260 0Q211 0 180.5-30.5Q150-61 150-112L150-392L26-392L26-496L150-496L150-650L276-650L276-496L412-496L412-392L276-392L276-134Q276-104 304-104L400-104" transform="translate(48.3 25) scale(0.017)"/><path d="M224 14Q171 14 129-4.5Q87-23 62.5-58.5Q38-94 38-145Q38-196 62.5-230.5Q87-265 130.5-282.5Q174-300 230-300L366-300L366-328Q366-363 344-385.5Q322-408 274-408Q227-408 204-386.5Q181-365 174-331L58-370Q70-408 96.5-439.5Q123-471 167.5-490.5Q212-510 276-510Q374-510 431-461Q488-412 488-319L488-134Q488-104 516-104L556-104L556 0L472 0Q435 0 411-18Q387-36 387-66L387-67L368-67Q364-55 350-35.5Q336-16 306-1Q276 14 224 14M246-88Q299-88 332.5-117.5Q366-147 366-196L366-206L239-206Q204-206 184-191Q164-176 164-149Q164-122 185-105Q206-88 246-88" transform="translate(56.05 25) scale(0.017)"/><path d="M303 14Q231 14 172.5-16Q114-46 80-103Q46-160 46-241L46-255Q46-336 80-393Q114-450 172.5-480Q231-510 303-510Q374-510 425-485Q476-460 507.5-416.5Q539-373 549-318L427-292Q423-322 409-346Q395-370 369.5-384Q344-398 306-398Q268-398 237.5-381.5Q207-365 189.5-332.5Q172-300 172-253L172-243Q172-196 189.5-163.5Q207-131 237.5-114.5Q268-98 306-98Q363-98 392.5-127.5Q422-157 430-205L552-176Q539-123 507.5-79.5Q476-36 425-11Q374 14 303 14" transform="translate(65.71 25) scale(0.017)"/><path d="M196 0L70 0L70-700L196-700L196-313L214-313L378-496L542-496L313-256L550 0L388 0L214-197L196-197" transform="translate(75.67 25) scale(0.017)"/></g>
+<path d="M101.26 19h58" stroke="#2c3747" stroke-width="1.5" stroke-linecap="round"/>
+<circle class="hop motion" cx="101.26" cy="19" r="2.6" fill="#2dd4bf"/>
+<circle cx="166.26" cy="19" r="3.5" fill="#0a0e14" stroke="#2dd4bf" stroke-width="1.5"/>
+<rect x=".5" y=".5" width="183" height="37" rx="10" fill="none" stroke="#1e2733"/>
+
+</svg>
