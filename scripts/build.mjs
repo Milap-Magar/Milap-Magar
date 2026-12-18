@@ -7,8 +7,10 @@
    contribution chart stays current (.github/workflows/readme-assets.yml).
 
    Why the text is built this way:
-   - Display text (name, headings, titles) is drawn from glyph outlines in font.json
-     (Space Grotesk 500/700, SIL OFL), so it renders identically on every OS.
+   - Display text is drawn from glyph outlines in font.json, so it renders identically
+     on every OS: Space Grotesk 500/700 for titles, Caveat 700 ("script") for the
+     handwritten headings and Permanent Marker ("brush") for the name. Caveat and
+     Space Grotesk are SIL OFL; Permanent Marker is Apache 2.0.
    - Small labels use the system monospace with an explicit textLength, so chip and
      typing widths are deterministic even though the font differs per machine.
    - Images in a README cannot load fonts, scripts or other files, so everything is
@@ -133,17 +135,19 @@ const buttons = [
 
 /* ──────────────────────────── TOKENS ──────────────────────────── */
 
+/* Black and white only: `ink` is the main accent, `ash` the secondary one and `mist`
+   marks what's in progress (learning, right now). */
 const C = {
-  bg: "#0a0e14",
-  raised: "#111823",
-  line: "#1e2733",
-  line2: "#2c3747",
-  text: "#e8edf4",
-  text2: "#9aa7b8",
-  text3: "#6b7889",
-  teal: "#2dd4bf",
-  violet: "#a78bfa",
-  coral: "#ff8f6b",
+  bg: "#050505",
+  raised: "#111111",
+  line: "#1f1f1f",
+  line2: "#333333",
+  text: "#f2f2f2",
+  text2: "#a3a3a3",
+  text3: "#6b6b6b",
+  ink: "#ffffff",
+  ash: "#8c8c8c",
+  mist: "#d4d4d4",
 };
 
 const MONO = "ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace";
@@ -276,10 +280,10 @@ function frame({ w, h, title, desc = "", body, defs = "", css = "", rx = 14, glo
 <style>${BASE_CSS}.g-a{animation:drift-a 13s ease-in-out infinite alternate}.g-b{animation:drift-b 17s ease-in-out infinite alternate}${css}</style>
 <defs>
 <clipPath id="card"><rect x=".5" y=".5" width="${w - 1}" height="${h - 1}" rx="${rx}"/></clipPath>
-<radialGradient id="gt"><stop offset="0" stop-color="${C.teal}" stop-opacity=".2"/><stop offset="1" stop-color="${C.teal}" stop-opacity="0"/></radialGradient>
-<radialGradient id="gv"><stop offset="0" stop-color="${C.violet}" stop-opacity=".2"/><stop offset="1" stop-color="${C.violet}" stop-opacity="0"/></radialGradient>
-<linearGradient id="rg" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="${w}" y2="${h}"><stop offset="0" stop-color="${C.teal}"/><stop offset="1" stop-color="${C.violet}"/></linearGradient>
-<linearGradient id="tv" x1="0" x2="1" y1="0" y2="0"><stop offset="0" stop-color="${C.teal}"/><stop offset="1" stop-color="${C.violet}"/></linearGradient>
+<radialGradient id="gt"><stop offset="0" stop-color="${C.ink}" stop-opacity=".07"/><stop offset="1" stop-color="${C.ink}" stop-opacity="0"/></radialGradient>
+<radialGradient id="gv"><stop offset="0" stop-color="${C.ash}" stop-opacity=".09"/><stop offset="1" stop-color="${C.ash}" stop-opacity="0"/></radialGradient>
+<linearGradient id="rg" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="${w}" y2="${h}"><stop offset="0" stop-color="${C.ink}"/><stop offset="1" stop-color="${C.ash}"/></linearGradient>
+<linearGradient id="tv" x1="0" x2="1" y1="0" y2="0"><stop offset="0" stop-color="${C.ink}"/><stop offset="1" stop-color="${C.ash}"/></linearGradient>
 <pattern id="dots" width="18" height="18" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1" fill="#fff" fill-opacity=".09"/></pattern>
 <linearGradient id="df" x1="0" x2="1" y1="0" y2="0"><stop offset=".25" stop-color="#fff" stop-opacity="0"/><stop offset="1" stop-color="#fff"/></linearGradient>
 <mask id="dm"><rect width="${w}" height="${h}" fill="url(#df)"/></mask>
@@ -295,11 +299,11 @@ ${runnerMarkup}
 }
 
 /** A pulsing node: solid dot with a ring that expands and fades. */
-const beacon = (x, y, color = C.teal, size = 4) =>
+const beacon = (x, y, color = C.ink, size = 4) =>
   `<circle class="fx ping" cx="${x}" cy="${y}" r="${size}" fill="${color}"/><circle cx="${x}" cy="${y}" r="${size}" fill="${color}"/>`;
 
 /** Chips laid out left to right, wrapping at `maxW`. Returns the markup and how many rows it took. */
-function chips(items, { x, y, maxW, size = 11.5, h = 26, gap = 7, padL = 9, padR = 11, accent = C.teal, maxRows = Infinity }) {
+function chips(items, { x, y, maxW, size = 11.5, h = 26, gap = 7, padL = 9, padR = 11, accent = C.ink, maxRows = Infinity }) {
   let cx = x;
   let row = 0;
   let hidden = 0;
@@ -361,7 +365,7 @@ function hero() {
 ${mono(line, { x: tx, y: ty, size, fill: C.text, attrs: `clip-path="url(#ty${i})"` })}`;
     })
     .join("\n");
-  const caret = `<g style="animation:blink 1s steps(1) infinite"><rect x="${tx}" y="${ty - size + 2}" width="8" height="${size + 2}" rx="1.5" fill="${C.teal}"><animate attributeName="x" calcMode="discrete" dur="${dur}" repeatCount="indefinite" values="${[tx + 2, ...steps.map((s) => r(tx + 2 + s.n * cw))].join(";")}" keyTimes="${[0, ...steps.map((s) => kt(s.t))].join(";")}"/></rect></g>`;
+  const caret = `<g style="animation:blink 1s steps(1) infinite"><rect x="${tx}" y="${ty - size + 2}" width="8" height="${size + 2}" rx="1.5" fill="${C.ink}"><animate attributeName="x" calcMode="discrete" dur="${dur}" repeatCount="indefinite" values="${[tx + 2, ...steps.map((s) => r(tx + 2 + s.n * cw))].join(";")}" keyTimes="${[0, ...steps.map((s) => kt(s.t))].join(";")}"/></rect></g>`;
 
   /* Pipeline: three sources, two transforms, one sink. Each of the four routes gets
      a packet that travels stage one, then stage two, on a 4s loop. */
@@ -389,7 +393,7 @@ ${mono(line, { x: tx, y: ty, size, fill: C.text, attrs: `clip-path="url(#ty${i})
   const packets = [];
   routes.forEach(([s, m], i) => {
     edges.push(`<path id="a${i}" d="${curve(src[s], mid[m])}"/>`);
-    const color = i % 2 ? C.violet : C.teal;
+    const color = i % 2 ? C.ash : C.ink;
     const begin = `${i}s`;
     packets.push(`<circle r="3" fill="${color}" opacity="0"><animateMotion dur="4s" begin="${begin}" repeatCount="indefinite" calcMode="linear" keyPoints="0;1;1" keyTimes="0;.5;1"><mpath xlink:href="#a${i}"/></animateMotion><animate attributeName="opacity" dur="4s" begin="${begin}" repeatCount="indefinite" values="0;1;1;0;0" keyTimes="0;.06;.44;.5;1"/></circle>
 <circle r="3" fill="${color}" opacity="0"><animateMotion dur="4s" begin="${begin}" repeatCount="indefinite" calcMode="linear" keyPoints="0;0;1" keyTimes="0;.5;1"><mpath xlink:href="#b${m}"/></animateMotion><animate attributeName="opacity" dur="4s" begin="${begin}" repeatCount="indefinite" values="0;0;1;1;0" keyTimes="0;.5;.56;.94;1"/></circle>`);
@@ -415,9 +419,9 @@ ${mono(line, { x: tx, y: ty, size, fill: C.text, attrs: `clip-path="url(#ty${i})
 
   const body = `
 ${beacon(48, 66)}
-<g class="fade">${mono(eyebrow, { x: 64, y: 70.5, size: 12, ls: 2.2, fill: C.teal, weight: 600 })}</g>
-${display(me.name, { x: 42, y: 140, size: 62, each: (p, i) => `<g class="rise" style="animation-delay:${r(0.1 + i * 0.045)}s">${p}</g>` })}
-<path d="M46 178l6 5-6 5" fill="none" stroke="${C.teal}" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<g class="fade">${mono(eyebrow, { x: 64, y: 70.5, size: 12, ls: 2.2, fill: C.ink, weight: 600 })}</g>
+${display(me.name, { x: 44, y: 142, size: 66, weight: "brush", each: (p, i) => `<g class="rise" style="animation-delay:${r(0.1 + i * 0.045)}s">${p}</g>` })}
+<path d="M46 178l6 5-6 5" fill="none" stroke="${C.ink}" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
 <g class="motion">${lineMarkup}${caret}</g>
 <g class="static">${mono(typed[0], { x: tx, y: ty, size, fill: C.text })}</g>
 <rect x="44" y="214" width="470" height="1" fill="url(#rule)"/>
@@ -425,10 +429,10 @@ ${display(me.name, { x: 42, y: 140, size: 62, each: (p, i) => `<g class="rise" s
 <g fill="none" stroke="url(#edge)" stroke-width="1.5" stroke-linecap="round">${edges.join("")}</g>
 <g class="motion">${packets.join("\n")}</g>
 ${src.map((p) => node(p, C.text3)).join("")}
-${mid.map((p) => node(p, C.teal)).join("")}
-<circle class="fx ping" cx="${sink.x}" cy="${sink.y}" r="7" fill="${C.teal}"/>
-<circle class="fx ping" cx="${sink.x}" cy="${sink.y}" r="7" fill="${C.teal}" style="animation-delay:1.2s"/>
-<circle cx="${sink.x}" cy="${sink.y}" r="7" fill="${C.teal}"/>
+${mid.map((p) => node(p, C.ink)).join("")}
+<circle class="fx ping" cx="${sink.x}" cy="${sink.y}" r="7" fill="${C.ink}"/>
+<circle class="fx ping" cx="${sink.x}" cy="${sink.y}" r="7" fill="${C.ink}" style="animation-delay:1.2s"/>
+<circle cx="${sink.x}" cy="${sink.y}" r="7" fill="${C.ink}"/>
 ${mono("warehouse", { x: sink.x, y: sink.y + 28, size: 9.5, fill: C.text3, anchor: "middle" })}`;
 
   return frame({
@@ -438,16 +442,16 @@ ${mono("warehouse", { x: sink.x, y: sink.y + 28, size: 9.5, fill: C.text3, ancho
     desc: `${typed[0]} Based in ${me.location}. Animated diagram of a data pipeline: three sources feed two transforms and one warehouse.`,
     glow: "drift",
     runner: { dur: 10, length: 140 },
-    defs: `<linearGradient id="edge" gradientUnits="userSpaceOnUse" x1="592" x2="786" y1="0" y2="0"><stop offset="0" stop-color="${C.line2}"/><stop offset="1" stop-color="${C.teal}"/></linearGradient>
+    defs: `<linearGradient id="edge" gradientUnits="userSpaceOnUse" x1="592" x2="786" y1="0" y2="0"><stop offset="0" stop-color="${C.line2}"/><stop offset="1" stop-color="${C.ink}"/></linearGradient>
 <linearGradient id="rule" x1="0" x2="1" y1="0" y2="0"><stop offset="0" stop-color="${C.line2}"/><stop offset="1" stop-color="${C.line2}" stop-opacity="0"/></linearGradient>`,
     body,
   });
 }
 
 function heading(label) {
-  const size = 17;
-  const x0 = 38;
-  const pipe = r(x0 + measure(label, size) + 16);
+  const size = 27;
+  const x0 = 36;
+  const pipe = r(x0 + measure(label.toLowerCase(), size, "script") + 16);
   const len = 58;
   const w = Math.ceil(pipe + len + 24);
   const h = 38;
@@ -459,11 +463,11 @@ function heading(label) {
     glow: false,
     dots: false,
     css: `@keyframes hop{0%{transform:translateX(0);opacity:0}15%,80%{opacity:1}100%{transform:translateX(${len}px);opacity:0}}.hop{animation:hop 2.2s cubic-bezier(.5,0,.3,1) infinite}`,
-    body: `${beacon(20, 19, C.teal, 3.5)}
-${display(label, { x: x0, y: 25, size })}
+    body: `${beacon(20, 19, C.ink, 3.5)}
+${display(label.toLowerCase(), { x: x0, y: 27, size, weight: "script" })}
 <path d="M${pipe} 19h${len}" stroke="${C.line2}" stroke-width="1.5" stroke-linecap="round"/>
-<circle class="hop motion" cx="${pipe}" cy="19" r="2.6" fill="${C.teal}"/>
-<circle cx="${pipe + len + 7}" cy="19" r="3.5" fill="${C.bg}" stroke="${C.teal}" stroke-width="1.5"/>`,
+<circle class="hop motion" cx="${pipe}" cy="19" r="2.6" fill="${C.ink}"/>
+<circle cx="${pipe + len + 7}" cy="19" r="3.5" fill="${C.bg}" stroke="${C.ink}" stroke-width="1.5"/>`,
   });
 }
 
@@ -482,7 +486,7 @@ function button({ label, icon: ic }, i) {
     css: `@keyframes sweep{0%{transform:translateX(-70px)}22%,100%{transform:translateX(${w + 40}px)}}.sweep{animation:sweep 5.5s ease-in-out ${r(1 + i * 0.5)}s infinite both}`,
     body: `<rect x=".5" y=".5" width="${w - 1}" height="${h - 1}" rx="10" fill="${C.raised}"/>
 <g clip-path="url(#card)"><g class="sweep motion"><path d="M0 0h34l-14 ${h}h-34z" fill="url(#sh)"/></g></g>
-${icon(ic, { x: 16, y: 12, size: 16, color: C.teal })}
+${icon(ic, { x: 16, y: 12, size: 16, color: C.ink })}
 ${display(label, { x: 42, y: 25.5, size, weight: 500 })}`,
   });
 }
@@ -504,14 +508,14 @@ function profile() {
     h,
     title: `${me.name}, ${me.role} at ${me.company}`,
     desc: facts.map(([k, v]) => `${k}: ${v}.`).join(" "),
-    defs: `<clipPath id="face"><circle cx="${cx}" cy="${cy}" r="40"/></clipPath>`,
+    defs: `<clipPath id="face"><circle cx="${cx}" cy="${cy}" r="40"/></clipPath><filter id="mono"><feColorMatrix type="saturate" values="0"/></filter>`,
     css: `@keyframes spin{to{transform:rotate(360deg)}}.spin{animation:spin 26s linear infinite}`,
-    body: `<image xlink:href="data:image/jpeg;base64,${PORTRAIT}" x="${cx - 40}" y="${cy - 40}" width="80" height="80" preserveAspectRatio="xMidYMid slice" clip-path="url(#face)"/>
+    body: `<image xlink:href="data:image/jpeg;base64,${PORTRAIT}" x="${cx - 40}" y="${cy - 40}" width="80" height="80" preserveAspectRatio="xMidYMid slice" clip-path="url(#face)" filter="url(#mono)"/>
 <circle cx="${cx}" cy="${cy}" r="40" fill="none" stroke="${C.bg}" stroke-opacity=".5" stroke-width="2"/>
 <g class="fx spin"><circle cx="${cx}" cy="${cy}" r="47" fill="none" stroke="url(#tv)" stroke-width="1.5" stroke-dasharray="4 6" stroke-linecap="round"/></g>
 ${display(me.name, { x: 134, y: 62, size: 22 })}
 ${sans(me.role, { x: 134, y: 84, size: 13.5, fill: C.text })}
-${mono(`@ ${me.company}`, { x: 134, y: 104, size: 11.5, fill: C.teal })}
+${mono(`@ ${me.company}`, { x: 134, y: 104, size: 11.5, fill: C.ink })}
 <path d="M24 134h${TILE_W - 48}" stroke="${C.line}"/>
 ${rows}`,
   });
@@ -523,7 +527,7 @@ function nowCard() {
     .map((text, i) => {
       const lines = wrap(text, 46);
       const top = y;
-      const out = `<g class="rise" style="animation-delay:${r(0.2 + i * 0.15)}s"><path d="M26 ${top - 8}l5 4-5 4" fill="none" stroke="${C.teal}" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>${lines
+      const out = `<g class="rise" style="animation-delay:${r(0.2 + i * 0.15)}s"><path d="M26 ${top - 8}l5 4-5 4" fill="none" stroke="${C.ink}" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>${lines
         .map((line, j) => sans(line, { x: 42, y: top + j * 18, size: 13, fill: i === 0 ? C.text : C.text2 }))
         .join("")}</g>`;
       y += lines.length * 18 + 11;
@@ -535,7 +539,7 @@ function nowCard() {
     h: 216,
     title: "Right now",
     desc: now.join(" "),
-    body: `${beacon(29, 36, C.coral, 3.5)}
+    body: `${beacon(29, 36, C.mist, 3.5)}
 ${display("Right now", { x: 44, y: 41.5, size: 16 })}
 ${items}`,
   });
@@ -554,12 +558,12 @@ function journeyCard() {
       const x = xs[i];
       const future = i > cur;
       const dot = s.current
-        ? `<circle class="fx ping" cx="${x}" cy="${y}" r="7" fill="${C.teal}"/><circle cx="${x}" cy="${y}" r="7" fill="${C.teal}"/><circle cx="${x}" cy="${y}" r="2.6" fill="${C.bg}"/>`
-        : `<circle cx="${x}" cy="${y}" r="5.5" fill="${C.bg}" stroke="${future ? C.violet : C.teal}" stroke-width="1.5" ${future ? 'stroke-dasharray="2.5 2.5"' : ""}/>`;
+        ? `<circle class="fx ping" cx="${x}" cy="${y}" r="7" fill="${C.ink}"/><circle cx="${x}" cy="${y}" r="7" fill="${C.ink}"/><circle cx="${x}" cy="${y}" r="2.6" fill="${C.bg}"/>`
+        : `<circle cx="${x}" cy="${y}" r="5.5" fill="${C.bg}" stroke="${future ? C.ash : C.ink}" stroke-width="1.5" ${future ? 'stroke-dasharray="2.5 2.5"' : ""}/>`;
       return `<g class="rise" style="animation-delay:${r(0.2 + i * 0.35)}s">
-${mono(s.when, { x, y: y - 26, size: 11, ls: 1.4, fill: s.current ? C.text : future ? C.violet : C.teal, anchor: "middle", weight: 600 })}
+${mono(s.when, { x, y: y - 26, size: 11, ls: 1.4, fill: s.current ? C.text : future ? C.ash : C.ink, anchor: "middle", weight: 600 })}
 ${display(s.title, { x, y: y + 38, size: 15, anchor: "middle", fill: future ? C.text2 : C.text })}
-${s.lines.map((line, j) => sans(line, { x, y: y + 58 + j * 16, size: 12, fill: s.current ? C.teal : C.text2, anchor: "middle" })).join("")}
+${s.lines.map((line, j) => sans(line, { x, y: y + 58 + j * 16, size: 12, fill: s.current ? C.ink : C.text2, anchor: "middle" })).join("")}
 </g>${dot}`;
     })
     .join("\n");
@@ -569,12 +573,12 @@ ${s.lines.map((line, j) => sans(line, { x, y: y + 58 + j * 16, size: 12, fill: s
     title: "Journey",
     desc: journey.map((s) => `${s.when}: ${s.title} — ${s.lines.join(" ")}.`).join(" "),
     glow: "drift",
-    defs: `<linearGradient id="road-g" gradientUnits="userSpaceOnUse" x1="${xs[0]}" x2="${xc}" y1="0" y2="0"><stop offset="0" stop-color="${C.violet}"/><stop offset="1" stop-color="${C.teal}"/></linearGradient>`,
+    defs: `<linearGradient id="road-g" gradientUnits="userSpaceOnUse" x1="${xs[0]}" x2="${xc}" y1="0" y2="0"><stop offset="0" stop-color="${C.ash}"/><stop offset="1" stop-color="${C.ink}"/></linearGradient>`,
     css: `@keyframes draw{from{stroke-dashoffset:1}to{stroke-dashoffset:0}}.draw{stroke-dasharray:1 1;animation:draw 2.2s cubic-bezier(.4,0,.2,1) .2s both}
 @keyframes march{to{stroke-dashoffset:-18}}.march{animation:march 1.1s linear infinite}`,
     body: `<path d="M${xs[0]} ${y}H${xl}" stroke="${C.line2}" stroke-width="2" stroke-linecap="round"/>
 <path id="road" class="draw" pathLength="1" d="M${xs[0]} ${y}H${xc}" stroke="url(#road-g)" stroke-width="2" stroke-linecap="round"/>
-<path class="march" d="M${xc + 12} ${y}H${xl - 10}" stroke="${C.violet}" stroke-width="2" stroke-dasharray="3 6" stroke-linecap="round"/>
+<path class="march" d="M${xc + 12} ${y}H${xl - 10}" stroke="${C.ash}" stroke-width="2" stroke-dasharray="3 6" stroke-linecap="round"/>
 <g class="motion"><circle r="3" fill="${C.text}" opacity="0"><animateMotion dur="5s" begin="2.4s" repeatCount="indefinite" calcMode="spline" keyPoints="0;1;1" keyTimes="0;.6;1" keySplines=".4 0 .2 1;0 0 1 1"><mpath xlink:href="#road"/></animateMotion><animate attributeName="opacity" dur="5s" begin="2.4s" repeatCount="indefinite" values="0;1;1;0;0" keyTimes="0;.06;.52;.6;1"/></circle></g>
 ${stops}`,
   });
@@ -584,7 +588,7 @@ function stackCards() {
   const pad = 20;
   const top = 52;
   const laid = stack.map((group) => {
-    const accent = group.learning ? C.coral : C.teal;
+    const accent = group.learning ? C.mist : C.ink;
     return { group, accent, ...chips(group.items, { x: pad, y: top, maxW: TILE_W - pad * 2, accent }) };
   });
   return laid.map(({ group, accent, markup, rows }, i) => {
@@ -596,7 +600,7 @@ function stackCards() {
       h,
       title: `${group.title}: ${group.items.map(([label]) => label).join(", ")}`,
       body: `${mono(group.title.toUpperCase(), { x: pad, y: 33, size: 11, ls: 1.8, fill: accent, weight: 600 })}
-${group.learning ? beacon(TILE_W - pad - 4, 29, C.coral, 3) : mono(String(group.items.length).padStart(2, "0"), { x: TILE_W - pad, y: 33, size: 10.5, fill: C.text3, anchor: "end" })}
+${group.learning ? beacon(TILE_W - pad - 4, 29, C.mist, 3) : mono(String(group.items.length).padStart(2, "0"), { x: TILE_W - pad, y: 33, size: 10.5, fill: C.text3, anchor: "end" })}
 ${markup}`,
     });
     return [`stack-${group.slug}.svg`, svg];
@@ -622,7 +626,7 @@ function projectCard(p, i) {
     desc: `${p.text} Built with ${p.tech.join(", ")}.`,
     runner: { dur: 7, delay: i * 1.3, length: 70 },
     css: `@keyframes nudge{0%,100%{transform:none}50%{transform:translate(2px,-2px)}}.nudge{animation:nudge 2.4s ease-in-out ${r(i * 0.3)}s infinite}`,
-    body: `${icon("repo", { x: pad, y: 22, size: 17, color: C.teal })}
+    body: `${icon("repo", { x: pad, y: 22, size: 17, color: C.ink })}
 ${display(p.title, { x: pad + 26, y: 36.5, size: 18 })}
 <g class="nudge">${icon("arrow", { x: TILE_W - pad - 16, y: 22, size: 16, color: C.text3 })}</g>
 ${lines.map((line, j) => sans(line, { x: pad, y: 68 + j * 18.5, size: 13 })).join("")}
@@ -707,7 +711,7 @@ function activity(days) {
     title: `GitHub activity: ${total.toLocaleString("en-US")} contributions in the last 12 months`,
     desc: `${active} active days, longest streak ${longest} days, busiest week ${peak.count} contributions. Weekly contribution chart.`,
     glow: "drift",
-    defs: `<linearGradient id="fill" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="${C.teal}" stop-opacity=".34"/><stop offset="1" stop-color="${C.teal}" stop-opacity="0"/></linearGradient>`,
+    defs: `<linearGradient id="fill" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="${C.ink}" stop-opacity=".18"/><stop offset="1" stop-color="${C.ink}" stop-opacity="0"/></linearGradient>`,
     css: `@keyframes draw{from{stroke-dashoffset:1}to{stroke-dashoffset:0}}.draw{stroke-dasharray:1 1;animation:draw 2.6s cubic-bezier(.4,0,.2,1) .2s both}`,
     body: `<g class="rise">${stat(total.toLocaleString("en-US"), "CONTRIBUTIONS · LAST 12 MONTHS", 36, 86, 40)}</g>
 <g class="rise" style="animation-delay:.15s">${stat(String(active), "ACTIVE DAYS", 36, 160, 26)}</g>
@@ -715,7 +719,7 @@ function activity(days) {
 ${grid}
 <path class="fade" style="animation-delay:1.2s;animation-duration:1.6s" d="${area}" fill="url(#fill)"/>
 <path id="line" class="draw" pathLength="1" d="${line}" fill="none" stroke="url(#tv)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-<g class="fade" style="animation-delay:2.4s"><circle class="fx ping" cx="${r(px)}" cy="${r(py)}" r="4" fill="${C.violet}"/><circle cx="${r(px)}" cy="${r(py)}" r="4" fill="${C.violet}" stroke="${C.bg}" stroke-width="1.5"/>
+<g class="fade" style="animation-delay:2.4s"><circle class="fx ping" cx="${r(px)}" cy="${r(py)}" r="4" fill="${C.ash}"/><circle cx="${r(px)}" cy="${r(py)}" r="4" fill="${C.ash}" stroke="${C.bg}" stroke-width="1.5"/>
 ${mono(`PEAK ${peak.count}/WK`, { x: peakLabelX, y: py - 12, size: 9.5, ls: 0.8, fill: C.text2, anchor: "middle" })}</g>
 <g class="motion"><circle r="3.2" fill="${C.text}" opacity="0"><animateMotion dur="9s" begin="3s" repeatCount="indefinite" calcMode="linear"><mpath xlink:href="#line"/></animateMotion><animate attributeName="opacity" dur="9s" begin="3s" repeatCount="indefinite" values="0;1;1;0" keyTimes="0;.04;.96;1"/></circle></g>
 ${months.join("")}`,
@@ -740,11 +744,11 @@ function footer() {
     css: `@keyframes flow{to{transform:translateX(${period}px)}}@keyframes ebb{to{transform:translateX(-${period}px)}}
 .flow{animation:flow 9s linear infinite}.ebb{animation:ebb 13s linear infinite}`,
     body: `<g clip-path="url(#card)" fill="none" stroke-width="1.5" stroke-linecap="round">
-<g class="flow"><path d="${wave(34, 16)}" stroke="${C.teal}" stroke-opacity=".55"/></g>
-<g class="ebb"><path d="${wave(34, -11)}" stroke="${C.violet}" stroke-opacity=".5"/></g>
+<g class="flow"><path d="${wave(34, 16)}" stroke="${C.ink}" stroke-opacity=".55"/></g>
+<g class="ebb"><path d="${wave(34, -11)}" stroke="${C.ash}" stroke-opacity=".5"/></g>
 </g>
-<rect x="${w / 2 - 112}" y="20" width="224" height="24" rx="12" fill="${C.bg}" stroke="${C.line2}"/>
-${mono("THANKS FOR STOPPING BY", { x: w / 2, y: 36, size: 10, ls: 1.6, fill: C.text2, anchor: "middle" })}`,
+<rect x="${w / 2 - 118}" y="15" width="236" height="34" rx="17" fill="${C.bg}" stroke="${C.line2}"/>
+${display("thanks for stopping by", { x: w / 2, y: 40, size: 24, weight: "script", fill: C.text, anchor: "middle" })}`,
   });
 }
 

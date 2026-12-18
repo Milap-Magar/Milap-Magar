@@ -21,53 +21,53 @@
 .g-a{animation:drift-a 13s ease-in-out infinite alternate}.g-b{animation:drift-b 17s ease-in-out infinite alternate}@keyframes nudge{0%,100%{transform:none}50%{transform:translate(2px,-2px)}}.nudge{animation:nudge 2.4s ease-in-out 0.6s infinite}</style>
 <defs>
 <clipPath id="card"><rect x=".5" y=".5" width="407" height="170" rx="14"/></clipPath>
-<radialGradient id="gt"><stop offset="0" stop-color="#2dd4bf" stop-opacity=".2"/><stop offset="1" stop-color="#2dd4bf" stop-opacity="0"/></radialGradient>
-<radialGradient id="gv"><stop offset="0" stop-color="#a78bfa" stop-opacity=".2"/><stop offset="1" stop-color="#a78bfa" stop-opacity="0"/></radialGradient>
-<linearGradient id="rg" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="408" y2="171"><stop offset="0" stop-color="#2dd4bf"/><stop offset="1" stop-color="#a78bfa"/></linearGradient>
-<linearGradient id="tv" x1="0" x2="1" y1="0" y2="0"><stop offset="0" stop-color="#2dd4bf"/><stop offset="1" stop-color="#a78bfa"/></linearGradient>
+<radialGradient id="gt"><stop offset="0" stop-color="#ffffff" stop-opacity=".07"/><stop offset="1" stop-color="#ffffff" stop-opacity="0"/></radialGradient>
+<radialGradient id="gv"><stop offset="0" stop-color="#8c8c8c" stop-opacity=".09"/><stop offset="1" stop-color="#8c8c8c" stop-opacity="0"/></radialGradient>
+<linearGradient id="rg" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="408" y2="171"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#8c8c8c"/></linearGradient>
+<linearGradient id="tv" x1="0" x2="1" y1="0" y2="0"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#8c8c8c"/></linearGradient>
 <pattern id="dots" width="18" height="18" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1" fill="#fff" fill-opacity=".09"/></pattern>
 <linearGradient id="df" x1="0" x2="1" y1="0" y2="0"><stop offset=".25" stop-color="#fff" stop-opacity="0"/><stop offset="1" stop-color="#fff"/></linearGradient>
 <mask id="dm"><rect width="408" height="171" fill="url(#df)"/></mask>
 
 </defs>
-<rect x=".5" y=".5" width="407" height="170" rx="14" fill="#0a0e14"/>
+<rect x=".5" y=".5" width="407" height="170" rx="14" fill="#050505"/>
 <g clip-path="url(#card)"><g class=""><circle cx="365.25" cy="-17.1" r="162.45" fill="url(#gt)"/></g>
 <g class=""><circle cx="25.65" cy="196.65" r="145.35" fill="url(#gv)"/></g><rect width="408" height="171" fill="url(#dots)" mask="url(#dm)"/></g>
-<path d="M5 4h12a2 2 0 012 2v14H7a2 2 0 01-2-2zM5 18a2 2 0 012-2h12M9 8h6" fill="none" stroke="#2dd4bf" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" transform="translate(22 22) scale(0.71)"/>
-<g fill="#e8edf4"><path d="M332 14Q202 14 126-58.5Q50-131 50-266L50-434Q50-569 126-641.5Q202-714 332-714Q461-714 531.5-643.5Q602-573 602-450L602-444L472-444L472-454Q472-516 437.5-556Q403-596 332-596Q262-596 222-553Q182-510 182-436L182-264Q182-191 222-147.5Q262-104 332-104Q403-104 437.5-144.5Q472-185 472-246L472-264L602-264L602-250Q602-127 531.5-56.5Q461 14 332 14" transform="translate(48 36.5) scale(0.018)"/><path d="M306 14Q232 14 173-16Q114-46 80-103Q46-160 46-240L46-256Q46-336 80-393Q114-450 173-480Q232-510 306-510Q380-510 439-480Q498-450 532-393Q566-336 566-256L566-240Q566-160 532-103Q498-46 439-16Q380 14 306 14M306-98Q364-98 402-135.5Q440-173 440-243L440-253Q440-323 402.5-360.5Q365-398 306-398Q248-398 210-360.5Q172-323 172-253L172-243Q172-173 210-135.5Q248-98 306-98" transform="translate(59.59 36.5) scale(0.018)"/><path d="M270 14Q211 14 159.5-15.5Q108-45 77-102Q46-159 46-240L46-256Q46-337 77-394Q108-451 159-480.5Q210-510 270-510Q315-510 345.5-499.5Q376-489 395-473Q414-457 424-439L442-439L442-700L568-700L568 0L444 0L444-60L426-60Q409-32 373.5-9Q338 14 270 14M308-96Q366-96 405-133.5Q444-171 444-243L444-253Q444-325 405.5-362.5Q367-400 308-400Q250-400 211-362.5Q172-325 172-253L172-243Q172-171 211-133.5Q250-96 308-96" transform="translate(70.61 36.5) scale(0.018)"/><path d="M296 14Q222 14 165.5-17.5Q109-49 77.5-106.5Q46-164 46-242L46-254Q46-332 77-389.5Q108-447 164-478.5Q220-510 294-510Q367-510 421-477.5Q475-445 505-387.5Q535-330 535-254L535-211L174-211Q176-160 212-128Q248-96 300-96Q353-96 378-119Q403-142 416-170L519-116Q505-90 478.5-59.5Q452-29 408-7.5Q364 14 296 14M175-305L407-305Q403-348 372.5-374Q342-400 293-400Q242-400 212-374Q182-348 175-305" transform="translate(82.09 36.5) scale(0.018)"/><path d="M196 0L66 0L66-700L317-700L456-90L474-90L474-700L604-700L604 0L353 0L214-610L196-610" transform="translate(92.48 36.5) scale(0.018)"/><path d="M296 14Q222 14 165.5-17.5Q109-49 77.5-106.5Q46-164 46-242L46-254Q46-332 77-389.5Q108-447 164-478.5Q220-510 294-510Q367-510 421-477.5Q475-445 505-387.5Q535-330 535-254L535-211L174-211Q176-160 212-128Q248-96 300-96Q353-96 378-119Q403-142 416-170L519-116Q505-90 478.5-59.5Q452-29 408-7.5Q364 14 296 14M175-305L407-305Q403-348 372.5-374Q342-400 293-400Q242-400 212-374Q182-348 175-305" transform="translate(104.54 36.5) scale(0.018)"/><path d="M276 14Q179 14 117-28Q55-70 42-148L158-178Q165-143 181.5-123Q198-103 222.5-94.5Q247-86 276-86Q320-86 341-101.5Q362-117 362-140Q362-163 342-175.5Q322-188 278-196L250-201Q198-211 155-228.5Q112-246 86-277Q60-308 60-357Q60-431 114-470.5Q168-510 256-510Q339-510 394-473Q449-436 466-376L349-340Q341-378 316.5-394Q292-410 256-410Q220-410 201-397.5Q182-385 182-363Q182-339 202-327.5Q222-316 256-310L284-305Q340-295 385.5-278.5Q431-262 457.5-231.5Q484-201 484-149Q484-71 427.5-28.5Q371 14 276 14" transform="translate(114.92 36.5) scale(0.018)"/><path d="M400 0L260 0Q211 0 180.5-30.5Q150-61 150-112L150-392L26-392L26-496L150-496L150-650L276-650L276-496L412-496L412-392L276-392L276-134Q276-104 304-104L400-104" transform="translate(124.18 36.5) scale(0.018)"/></g>
-<g class="nudge"><path d="M7 17L17 7M9 7h8v8" fill="none" stroke="#6b7889" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" transform="translate(370 22) scale(0.67)"/></g>
-<text class="s" x="22" y="68" font-size="13" font-weight="400" fill="#9aa7b8" text-anchor="start">Code hosting with no custom server. Authorization</text><text class="s" x="22" y="86.5" font-size="13" font-weight="400" fill="#9aa7b8" text-anchor="start">lives in the database: PostgreSQL row-level security</text><text class="s" x="22" y="105" font-size="13" font-weight="400" fill="#9aa7b8" text-anchor="start">policies and PL/pgSQL triggers.</text>
+<path d="M5 4h12a2 2 0 012 2v14H7a2 2 0 01-2-2zM5 18a2 2 0 012-2h12M9 8h6" fill="none" stroke="#ffffff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" transform="translate(22 22) scale(0.71)"/>
+<g fill="#f2f2f2"><path d="M332 14Q202 14 126-58.5Q50-131 50-266L50-434Q50-569 126-641.5Q202-714 332-714Q461-714 531.5-643.5Q602-573 602-450L602-444L472-444L472-454Q472-516 437.5-556Q403-596 332-596Q262-596 222-553Q182-510 182-436L182-264Q182-191 222-147.5Q262-104 332-104Q403-104 437.5-144.5Q472-185 472-246L472-264L602-264L602-250Q602-127 531.5-56.5Q461 14 332 14" transform="translate(48 36.5) scale(0.018)"/><path d="M306 14Q232 14 173-16Q114-46 80-103Q46-160 46-240L46-256Q46-336 80-393Q114-450 173-480Q232-510 306-510Q380-510 439-480Q498-450 532-393Q566-336 566-256L566-240Q566-160 532-103Q498-46 439-16Q380 14 306 14M306-98Q364-98 402-135.5Q440-173 440-243L440-253Q440-323 402.5-360.5Q365-398 306-398Q248-398 210-360.5Q172-323 172-253L172-243Q172-173 210-135.5Q248-98 306-98" transform="translate(59.59 36.5) scale(0.018)"/><path d="M270 14Q211 14 159.5-15.5Q108-45 77-102Q46-159 46-240L46-256Q46-337 77-394Q108-451 159-480.5Q210-510 270-510Q315-510 345.5-499.5Q376-489 395-473Q414-457 424-439L442-439L442-700L568-700L568 0L444 0L444-60L426-60Q409-32 373.5-9Q338 14 270 14M308-96Q366-96 405-133.5Q444-171 444-243L444-253Q444-325 405.5-362.5Q367-400 308-400Q250-400 211-362.5Q172-325 172-253L172-243Q172-171 211-133.5Q250-96 308-96" transform="translate(70.61 36.5) scale(0.018)"/><path d="M296 14Q222 14 165.5-17.5Q109-49 77.5-106.5Q46-164 46-242L46-254Q46-332 77-389.5Q108-447 164-478.5Q220-510 294-510Q367-510 421-477.5Q475-445 505-387.5Q535-330 535-254L535-211L174-211Q176-160 212-128Q248-96 300-96Q353-96 378-119Q403-142 416-170L519-116Q505-90 478.5-59.5Q452-29 408-7.5Q364 14 296 14M175-305L407-305Q403-348 372.5-374Q342-400 293-400Q242-400 212-374Q182-348 175-305" transform="translate(82.09 36.5) scale(0.018)"/><path d="M196 0L66 0L66-700L317-700L456-90L474-90L474-700L604-700L604 0L353 0L214-610L196-610" transform="translate(92.48 36.5) scale(0.018)"/><path d="M296 14Q222 14 165.5-17.5Q109-49 77.5-106.5Q46-164 46-242L46-254Q46-332 77-389.5Q108-447 164-478.5Q220-510 294-510Q367-510 421-477.5Q475-445 505-387.5Q535-330 535-254L535-211L174-211Q176-160 212-128Q248-96 300-96Q353-96 378-119Q403-142 416-170L519-116Q505-90 478.5-59.5Q452-29 408-7.5Q364 14 296 14M175-305L407-305Q403-348 372.5-374Q342-400 293-400Q242-400 212-374Q182-348 175-305" transform="translate(104.54 36.5) scale(0.018)"/><path d="M276 14Q179 14 117-28Q55-70 42-148L158-178Q165-143 181.5-123Q198-103 222.5-94.5Q247-86 276-86Q320-86 341-101.5Q362-117 362-140Q362-163 342-175.5Q322-188 278-196L250-201Q198-211 155-228.5Q112-246 86-277Q60-308 60-357Q60-431 114-470.5Q168-510 256-510Q339-510 394-473Q449-436 466-376L349-340Q341-378 316.5-394Q292-410 256-410Q220-410 201-397.5Q182-385 182-363Q182-339 202-327.5Q222-316 256-310L284-305Q340-295 385.5-278.5Q431-262 457.5-231.5Q484-201 484-149Q484-71 427.5-28.5Q371 14 276 14" transform="translate(114.92 36.5) scale(0.018)"/><path d="M400 0L260 0Q211 0 180.5-30.5Q150-61 150-112L150-392L26-392L26-496L150-496L150-650L276-650L276-496L412-496L412-392L276-392L276-134Q276-104 304-104L400-104" transform="translate(124.18 36.5) scale(0.018)"/></g>
+<g class="nudge"><path d="M7 17L17 7M9 7h8v8" fill="none" stroke="#6b6b6b" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" transform="translate(370 22) scale(0.67)"/></g>
+<text class="s" x="22" y="68" font-size="13" font-weight="400" fill="#a3a3a3" text-anchor="start">Code hosting with no custom server. Authorization</text><text class="s" x="22" y="86.5" font-size="13" font-weight="400" fill="#a3a3a3" text-anchor="start">lives in the database: PostgreSQL row-level security</text><text class="s" x="22" y="105" font-size="13" font-weight="400" fill="#a3a3a3" text-anchor="start">policies and PL/pgSQL triggers.</text>
 <g class="rise" style="animation-delay:0.15s">
-<rect x="22" y="127" width="77" height="22" rx="11" fill="#111823" stroke="#2c3747"/>
-<rect x="22" y="127" width="77" height="22" rx="11" fill="none" stroke="#2dd4bf" style="animation:scan 7s ease-in-out 1.2s infinite both"/>
+<rect x="22" y="127" width="77" height="22" rx="11" fill="#111111" stroke="#333333"/>
+<rect x="22" y="127" width="77" height="22" rx="11" fill="none" stroke="#ffffff" style="animation:scan 7s ease-in-out 1.2s infinite both"/>
 
-<text class="m" x="30" y="141.4" font-size="10" font-weight="400" fill="#e8edf4" text-anchor="start" textLength="60" lengthAdjust="spacing" >PostgreSQL</text>
+<text class="m" x="30" y="141.4" font-size="10" font-weight="400" fill="#f2f2f2" text-anchor="start" textLength="60" lengthAdjust="spacing" >PostgreSQL</text>
 </g>
 <g class="rise" style="animation-delay:0.22s">
-<rect x="105" y="127" width="65" height="22" rx="11" fill="#111823" stroke="#2c3747"/>
-<rect x="105" y="127" width="65" height="22" rx="11" fill="none" stroke="#2dd4bf" style="animation:scan 7s ease-in-out 1.6s infinite both"/>
+<rect x="105" y="127" width="65" height="22" rx="11" fill="#111111" stroke="#333333"/>
+<rect x="105" y="127" width="65" height="22" rx="11" fill="none" stroke="#ffffff" style="animation:scan 7s ease-in-out 1.6s infinite both"/>
 
-<text class="m" x="113" y="141.4" font-size="10" font-weight="400" fill="#e8edf4" text-anchor="start" textLength="48" lengthAdjust="spacing" >PL/pgSQL</text>
+<text class="m" x="113" y="141.4" font-size="10" font-weight="400" fill="#f2f2f2" text-anchor="start" textLength="48" lengthAdjust="spacing" >PL/pgSQL</text>
 </g>
 <g class="rise" style="animation-delay:0.29s">
-<rect x="176" y="127" width="65" height="22" rx="11" fill="#111823" stroke="#2c3747"/>
-<rect x="176" y="127" width="65" height="22" rx="11" fill="none" stroke="#2dd4bf" style="animation:scan 7s ease-in-out 2s infinite both"/>
+<rect x="176" y="127" width="65" height="22" rx="11" fill="#111111" stroke="#333333"/>
+<rect x="176" y="127" width="65" height="22" rx="11" fill="none" stroke="#ffffff" style="animation:scan 7s ease-in-out 2s infinite both"/>
 
-<text class="m" x="184" y="141.4" font-size="10" font-weight="400" fill="#e8edf4" text-anchor="start" textLength="48" lengthAdjust="spacing" >Supabase</text>
+<text class="m" x="184" y="141.4" font-size="10" font-weight="400" fill="#f2f2f2" text-anchor="start" textLength="48" lengthAdjust="spacing" >Supabase</text>
 </g>
 <g class="rise" style="animation-delay:0.36s">
-<rect x="247" y="127" width="47" height="22" rx="11" fill="#111823" stroke="#2c3747"/>
-<rect x="247" y="127" width="47" height="22" rx="11" fill="none" stroke="#2dd4bf" style="animation:scan 7s ease-in-out 2.4s infinite both"/>
+<rect x="247" y="127" width="47" height="22" rx="11" fill="#111111" stroke="#333333"/>
+<rect x="247" y="127" width="47" height="22" rx="11" fill="none" stroke="#ffffff" style="animation:scan 7s ease-in-out 2.4s infinite both"/>
 
-<text class="m" x="255" y="141.4" font-size="10" font-weight="400" fill="#e8edf4" text-anchor="start" textLength="30" lengthAdjust="spacing" >React</text>
+<text class="m" x="255" y="141.4" font-size="10" font-weight="400" fill="#f2f2f2" text-anchor="start" textLength="30" lengthAdjust="spacing" >React</text>
 </g>
 <g class="rise" style="animation-delay:0.43s">
-<rect x="300" y="127" width="77" height="22" rx="11" fill="#111823" stroke="#2c3747"/>
-<rect x="300" y="127" width="77" height="22" rx="11" fill="none" stroke="#2dd4bf" style="animation:scan 7s ease-in-out 2.8s infinite both"/>
+<rect x="300" y="127" width="77" height="22" rx="11" fill="#111111" stroke="#333333"/>
+<rect x="300" y="127" width="77" height="22" rx="11" fill="none" stroke="#ffffff" style="animation:scan 7s ease-in-out 2.8s infinite both"/>
 
-<text class="m" x="308" y="141.4" font-size="10" font-weight="400" fill="#e8edf4" text-anchor="start" textLength="60" lengthAdjust="spacing" >TypeScript</text>
+<text class="m" x="308" y="141.4" font-size="10" font-weight="400" fill="#f2f2f2" text-anchor="start" textLength="60" lengthAdjust="spacing" >TypeScript</text>
 </g>
 
-<rect x=".5" y=".5" width="407" height="170" rx="14" fill="none" stroke="#1e2733"/>
+<rect x=".5" y=".5" width="407" height="170" rx="14" fill="none" stroke="#1f1f1f"/>
 <rect class="runner" x=".5" y=".5" width="407" height="170" rx="14" fill="none" stroke="url(#rg)" stroke-width="1.5" stroke-linecap="round" stroke-dasharray="70 1059.96" style="--run:-1129.96;animation:run 7s linear 2.6s infinite"/>
 </svg>
